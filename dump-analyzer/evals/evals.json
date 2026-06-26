@@ -1,0 +1,23 @@
+{
+  "skill_name": "dump-analyzer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "请分析以下 dump 文件：\ndump位置：D:\\dump\\SupSOEV4.exe_PID_9492_Date_2026_06_15_Time_11_02_10_Auto Dump.dmp\npdb位置：H:\\work\\packs\\Set_VxSOE\\Windows\\V6.00.00.26258-20260605\\out\\pdb\n代码位置：H:\\work\\CBB\\Set_VxSOE\\trunk、H:\\work\\CBB\\Set_SupAdapter\\trunk\nwindbg位置：G:\\software\\windbg-x86-win10",
+      "expected_output": "生成完整的崩溃分析报告MD文件，包含基本信息、异常信息、调用栈、根本原因分析、修复方案等8个章节",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "帮我分析这个崩溃dump：\ndump: D:\\dumps\\TrendBlank.exe_20260613.dmp\npdb: \\\\build-server\\symbols\\TrendBlank\nsource: H:\\work\\V6.10.01.00-M_CodeReview\\src\nwindbg: C:\\Program Files\\Windows Kits\\10\\Debuggers\\x86",
+      "expected_output": "按步骤执行dump分析，生成崩溃分析报告，包含调用栈解析和根因定位",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "进程崩溃了，我有一个dump文件在 D:\\crash\\app_crash.dmp，符号文件在 D:\\symbols，源码在 E:\\project\\src，WinDbg装在 C:\\DebugTools，请帮我分析崩溃原因",
+      "expected_output": "自动收集四个输入项，执行完整的dump分析流程，输出崩溃分析报告",
+      "files": []
+    }
+  ]
+}
